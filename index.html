@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+</head>
+
+<body>
+
+<h2>Banknote Authentication Predictor</h2>
+
+Variance: <input id="f1"><br>
+Skewness: <input id="f2"><br>
+Curtosis: <input id="f3"><br>
+Entropy: <input id="f4"><br>
+
+<br><br>
+<button onclick="predict()">Predict</button>
+
+<p id="result"></p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
